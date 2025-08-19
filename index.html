@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="rw">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>V.4 Football</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+  <!-- HEADER + MENU -->
+  <header>
+    <div class="logo">V.4 Football</div>
+
+    <!-- Hamburger / toggle for mobile -->
+    <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-label="Toggle menu">
+      <i class="fa fa-bars"></i>
+    </button>
+
+    <nav>
+      <ul id="menu-list">
+        <li class="active"><a href="#" class="nav-link" data-section=""><i class="fa fa-home"></i> Home</a></li>
+        <li><a href="#" class="nav-link" data-section="about-content"><i class="fa-solid fa-info-circle"></i> About Us</a></li>
+        <li><a href="#" id="services-link"><i class="fa fa-clone"></i> Services</a></li>
+        <li><a href="#" class="nav-link" data-section=""><i class="fa fa-users"></i> Clients</a></li>
+        <li><a href="#" class="nav-link" data-section=""><i class="fa fa-angellist"></i> Investors</a></li>
+        <li><a href="#" class="nav-link" data-section=""><i class="fa fa-inr"></i> Pricing</a></li>
+        <li><a href="#" class="nav-link" data-section=""><i class="fa fa-edit"></i> Training</a></li>
+        <li><a href="#" id="contact-link"><i class="fa fa-phone"></i> Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- TITLE -->
+  <div class="title">
+    <h1>HOME RECIPES</h1>
+  </div>
+
+  <!-- BUTTONS -->
+  <div class="button">
+    <a href="#" id="watch-videos-btn" class="btn">WATCH VIDEOS</a>
+    <a href="#" class="btn">BASIC SKILLS</a>
+    <a href="#" class="btn">LEARN MORE</a>
+  </div>
+
+  <!-- SEARCH BOX -->
+  <div class="search-box">
+    <input type="text" id="site-search" placeholder="Type to search and press Enter" aria-label="Search site content" />
+    <button id="search-button" class="search-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+  </div>
+
+  <!-- MAIN AREA -->
+  <main id="main-content">
+
+    <!-- WATCH VIDEOS CONTENT -->
+    <section id="watch-videos-content" style="display: none; margin-top:20px;">
+      <h2>WATCH VIDEOS</h2>
+      <p>Reba ama video y’amakipe akomeye n’amakuru yerekeye umupira w’amaguru.</p>
+
+      <div class="team-gallery">
+        <div class="team-card">
+          <iframe width="300" height="170" src="https://www.youtube.com/embed/2Vf8B1BB2HA" title="Intore Fc" frameborder="0" allowfullscreen></iframe>
+          <h3>Intore Fc</h3>
+          <p><a href="https://www.realmadrid.com" target="_blank" rel="noopener">Official Website</a></p>
+        </div>
+
+        <div class="team-card">
+          <iframe width="300" height="170" src="https://www.youtube.com/embed/8qkZf4vFDvE" title="Rukundo Fc" frameborder="0" allowfullscreen></iframe>
+          <h3>Rukundo Fc</h3>
+          <p><a href="https://www.fcbarcelona.com" target="_blank" rel="noopener">Official Website</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US CONTENT -->
+    <section id="about-content" style="display: none; margin-top:20px;">
+      <h2>INTER CUP DE VILLAGE 4</h2>
+      <p>
+        INTER CUP DE VILLAGE 4 ni kimwe mu birori bikuru vy'umupira w'amaguru Muntara YA BUBANZA...
+      </p>
+    </section>
+
+    <!-- SERVICES TABS -->
+    <section id="services-tabs" style="display: none; margin-top: 20px;">
+      <div class="tabs">
+        <div class="tab active" data-target="overview">Overview</div>
+        <div class="tab" data-target="players">Players</div>
+        <div class="tab" data-target="matches">Matches</div>
+        <div class="tab" data-target="table">Table</div>
+      </div>
+
+      <div id="overview" class="content active">
+        <h2>Ibisobanuro rusangi</h2>
+        <p>INTARE BATINYA FC vs INTWARI FC.</p>
+        <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li>
+        <img src="intwari.jpg" alt="intwari.jpg" width="720" height="580" style="vertical-align: middle;"> 
+
+         <p>INTWARI FC .</p>
+        <img src="INTWARI L FC.jpg" alt="rukundo.jpg" width="500" height="620" style="vertical-align: left;">
+
+        <p>RUMURI FC.</p>
+        <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li>
+        <img src="RUMURI L FC.jpg" alt="rukundo.jpg" width="500" height="620" style="vertical-align: left;">
+
+        <p> AMASIPIRI FC.</p>
+        <img src="AMASIPIRI L FC.jpg" alt="rukundo.jpg" width="500" height="620" style="vertical-align: left;">
+
+        <p>MIRAVYO FC.</p>
+        <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li>
+        <img src="MIRAVYO L FC.jpg" alt="rukundo.jpg" width="500" height="620" style="vertical-align: left;">
+
+        <p>NINGA ACADEMY  vs RUMURI FC.</p>
+        <img src="rumuri.png" alt="rumuri.jpg" width="620" height="520" style="vertical-align: middle;">
+
+         <p>RUKUNDO FC vs AMASIPIRI FC.</p>
+         <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li>
+        <img src="rukundo.jpg" alt="rukundo.jpg" width="500" height="620" style="vertical-align: left;">
+
+        <P>RUKUNDO FC</p>
+          <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <img src="RUKUNDO L FC.png" alt="rukundo.jpg" width="500" height="620" style="vertical-align: left;">
+
+        <p>NINGA ACADEMY .</p> 
+        <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li>
+        <img src="NINGA ACADEMY L.png" alt="rukundo.jpg" width="500" height="620" style="vertical-align: left;">
+
+        <p>INTARE BATINYA FC</p>
+        <img src="INTARE BATINYA L FC.png" alt="rukundo.jpg" width="500" height="620" style="vertical-align: left;">
+
+        <p>INTORE FC</p>
+        <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li>
+        <img src="INTORE L FC.png" alt="rukundo.jpg" width="500" height="620" style="vertical-align: left;">
+      
+      </div>
+
+      <div id="players" class="content">
+        <h2>Abakinyi</h2>
+        <p> <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li></p>
+        <img src="asabl.jpg" alt="asabl.jpg" width="720" height="580" style="vertical-align: middle;">
+        <p> <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li></p>
+        <img src="abafana.jpg" alt="abafana.jpg" width="720" height="580" style="vertical-align: middle;">
+        <p> <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li></p>
+        <img src="av6.jpg" alt="av6.jpg" width="720" height="720" style="vertical-align: middle;">
+        <p> <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li></p>
+        <img src="securite.jpg" alt="securite.jpg" width="720" height="580" style="vertical-align: middle;">
+        <p> <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li></p>
+        <img src="av4.jpg" alt="av4.jpg" width="720" height="580" style="vertical-align: middle;">
+        <p> <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li></p>
+        <img src="refa.jpg" alt="refa.jpg" width="720" height="580" style="vertical-align: middle;">
+        <p> <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li></p>
+        <img src="irushanwa.jpg" alt="irushanwa.jpg" width="720" height="580" style="vertical-align: middle;">
+        <p> <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li></p>
+        <img src="ab.jpg" alt="ab.jpg" width="720" height="580" style="vertical-align: middle;">
+        <p> <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li>.</p>
+        <img src="bos.jpg" alt="bos.jpg" width="720" height="580" style="vertical-align: middle;">
+        <p> <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li></p>
+        <img src="ibikomb.jpg" alt="ibikomb.jpg" width="720" height="580" style="vertical-align: middle;">
+        <p> <li><a href="">https://www.facebook.com/share/1EjbsG5d3Q/</a></li>
+        <li><a href="">https://www.facebook.com/share/p/1HKbXHB9zQ/</a></li></p>
+        <img src="fet.jpg" alt="fet.jpg" width="720" height="580" style="vertical-align: middle;">
+      </div>
+
+      <div id="matches" class="content">
+        <h2>Imikino Itegerejwe 5 journe</h2>
+        <div class="match-card">
+          <div class="team">Rukundo FC </div>
+          <div class="team">Intwari FC</div>
+          <div>21 Aug - 15:00</div>
+        </div>
+        
+         <h2>Umugwi</h2>
+        <div class="match-card">
+          <div class="team">Miravyo FC</div>
+          <div class="team">Rumuri FC</div>
+          <div>22 Aug - 15:00</div>
+        </div>
+
+         <h2>Umugwi </h2>
+        <div class="match-card">
+          <div class="team">Amasipiri FC</div>
+          <div class="team">Ninga Academy</div>
+          <div>23 Aug - 15:00</div>
+        </div>
+
+         <h2>Umugwi</h2>
+        <div class="match-card">
+          <div class="team">Intore FC</div>
+          <div class="team">Intare Batinya FC</div>
+          <div>24 Aug - 15:00</div>
+        </div>
+        <h2>Imikino Itegerejwe 6 journe </h2>
+        <div class="match-card">
+          <div class="team">Intare FC</div>
+          <div class="team">Amasipiri FC</div>
+          <div>25 Aug - 15:00</div>
+        </div>
+        <h2>Umugwi </h2>
+        <div class="match-card">
+          <div class="team">Ninga Academy</div>
+          <div class="team">Miravyo FC</div>
+          <div>27 Aug - 15:00</div>
+        </div>
+        <h2>Umugwi </h2>
+        <div class="match-card">
+          <div class="team">Rumuri FC</div>
+          <div class="team">Intore FC</div>
+          <div>28 Aug - 15:00</div>
+        </div>
+        <h2>Umugwi </h2>
+        <div class="match-card">
+          <div class="team">Rukundo FC</div>
+          <div class="team">Intare Batinya FC</div>
+          <div>29 Aug - 15:00</div>
+        </div>
+        <h2>Imikino Itegerejwe 7 journe </h2>
+        <div class="match-card">
+          <div class="team">Miravyo FC</div>
+          <div class="team">Intware</div>
+          <div>30 Aug - 15:00</div>
+        </div>
+        <h2>Umugwi </h2>
+        <div class="match-card">
+          <div class="team">Intore FC</div>
+          <div class="team">Ninga Academy</div>
+          <div>31 Aug - 15:00</div>
+        </div>
+        <h2>Umugwi </h2>
+        <div class="match-card">
+          <div class="team">Amasipiri FC</div>
+          <div class="team">Intare Batinya FC</div>
+          <div>01 Sep - 15:00</div>
+        </div>
+        <h2>Imugwi </h2>
+        <div class="match-card">
+          <div class="team">Rukundo FC</div>
+          <div class="team">Rumuri FC</div>
+          <div>02 Sep - 15:00</div>
+        </div>
+
+      </div>
+
+      <div id="table" class="content">
+        <h2>Urutonde rw'Imigwi 5 journe</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Umwanya</th>
+              <th>Ikipe</th>
+              <th>Imikino</th>
+              <th>Itsinze</th>
+              <th>Yatsinzwe</th>
+              <th>Inganya</th>
+              <th>Ibitsindo</th>
+              <th>G.Diferent</th>
+              <th>Amanota</th>
+              
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+    <td>1</td>
+     <td><img src="RUKUNDO L FC.png" alt="Rukundo Fc" width="20" style="vertical-align: middle;"> Rukundo Fc</td>
+    <td>4</td><td>3</td><td>0</td><td>1</td><td>0</td><td>0</td><td>10
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="RUMURI L FC.jpg" alt="Rukundo FC" width="20" style="vertical-align: middle;"> Rumuri FC</td>
+    <td>4</td><td>2</td><td>0</td><td>1</td><td>5</td><td>1</td><td>7
+  </tr>
+  <tr>
+    <td>3</td>
+     <td><img src="INTARE BATINYA L FC.png" alt="Intare Batinya FC" width="20" style="vertical-align: middle;"> Intare Batinya FC</td>
+    <td>4</td><td>2</td><td>2</td><td>0</td><td>6</td><td>2</td><td>6
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="INTWARI L FC.jpg" alt="Intare FC" width="20" style="vertical-align: middle;"> Intwari FC</td>
+    <td>4</td><td>2</td><td>2</td><td>0</td><td>6</td><td>2</td><td>6
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="NINGA ACADEMY L.png" alt="Ninga Academy" width="20" style="vertical-align: middle;"> Ninga Academy</td>
+    <td>4</td><td>1</td><td>1</td><td>2</td><td>1</td><td>1</td><td>5
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="AMASIPIRI L FC.jpg" alt="Amasipiri FC" width="20" style="vertical-align: middle;"> Amasipiri FC</td>
+    <td>4</td><td>1</td><td>2</td><td>1</td><td>4</td><td>2</td><td>4
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="MIRAVYO L FC.jpg" alt="Miravyo FC" width="20" style="vertical-align: middle;"> Miravyo FC</td>
+    <td>4</td><td>1</td><td>2</td><td>1</td><td>5</td><td>2</td><td>4
+  </tr>
+  <tr>
+    <td>8</td>
+     <td><img src="INTORE L FC.png" alt="Intore FC" width="20" style="vertical-align: middle;"> Intore FC</td>
+    <td>4</td><td>1</td><td>3</td><td>0</td><td>2</td><td>3</td><td>3
+  </tr>
+  <tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TRAINING CONTENT -->
+    <section id="training-content" style="display: none; margin-top:20px;">
+      <h2>Training Zone</h2>
+      <p>Hano urashobora kwiga ibintu vyerekeye amakipe n’abakinnyi bayo.</p>
+    </section>
+
+    <!-- CONTACT CONTENT -->
+    <section id="contact-content" class="contact-section" style="display: none; margin-top:20px;">
+      <h2>Twandikire</h2>
+      <p>Abafise ico babaza canke baterera bo telefona kuri iyi numero: <strong>+257 762 178 050</strong></p>
+    </section>
+  </main>
+
+  <!-- JavaScript -->
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const menuList = document.getElementById('menu-list');
+  const searchInput = document.getElementById('site-search');
+  const searchButton = document.getElementById('search-button');
+
+  const sectionIds = [
+    'services-tabs',
+    'contact-content',
+    'about-content',
+    'training-content',
+    'watch-videos-content'
+  ];
+  const servicesTabsContainer = document.getElementById('services-tabs');
+
+  const normalize = text => text ? text.toString().toLowerCase() : '';
+
+  function hideAllSections() {
+    sectionIds.forEach(id => {
+      const el = document.getElementById(id);
+      if (el) {
+        el.style.display = 'none';
+        el.classList.remove('active');
+      }
+    });
+    if (servicesTabsContainer) {
+      servicesTabsContainer.querySelectorAll('.content').forEach(c => c.classList.remove('active'));
+      servicesTabsContainer.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    }
+  }
+
+  function showSection(sectionId) {
+    hideAllSections();
+    const el = document.getElementById(sectionId);
+    if (!el) return;
+    el.style.display = 'block';
+    el.classList.add('active');
+    if (sectionId === 'services-tabs') {
+      showTabDirect('overview');
+      const overviewTab = servicesTabsContainer.querySelector('.tab[data-target="overview"]');
+      if (overviewTab) {
+        servicesTabsContainer.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+        overviewTab.classList.add('active');
+      }
+    }
+    closeMenu();
+    scrollToMain();
+  }
+
+  function showTabDirect(tabId) {
+    servicesTabsContainer.querySelectorAll('.content').forEach(c => c.classList.remove('active'));
+    const content = document.getElementById(tabId);
+    if (content) content.classList.add('active');
+  }
+
+  function closeMenu() {
+    menuList.classList.remove('show');
+    menuToggle.setAttribute('aria-expanded', 'false');
+  }
+
+  function scrollToMain() {
+    const top = document.getElementById('main-content').offsetTop - 8;
+    window.scrollTo({ top, behavior: 'smooth' });
+  }
+
+  function runSearch(query) {
+    const q = normalize(query).trim();
+    if (q === '') {
+      hideAllSections();
+      return;
+    }
+    const sections = Array.from(document.querySelectorAll('main section'));
+    let firstMatch = null;
+    sections.forEach(sec => {
+      const text = normalize(sec.innerText || sec.textContent);
+      if (text.includes(q)) {
+        sec.style.display = 'block';
+        sec.classList.add('active');
+        if (!firstMatch) firstMatch = sec;
+      } else {
+        sec.style.display = 'none';
+        sec.classList.remove('active');
+      }
+    });
+    if (firstMatch) {
+      setTimeout(() => {
+        firstMatch.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }, 60);
+    } else {
+      alert('Nta makuru aboneka ahuye n\'ico warondera.');
+    }
+    closeMenu();
+  }
+
+  menuToggle.addEventListener('click', () => {
+    const willShow = menuList.classList.toggle('show');
+    menuToggle.setAttribute('aria-expanded', willShow ? 'true' : 'false');
+  });
+
+  menuList.addEventListener('click', e => {
+    const link = e.target.closest('a');
+    if (!link) return;
+    e.preventDefault();
+    const section = link.dataset.section;
+    if (link.id === 'services-link') {
+      showSection('services-tabs');
+    } else if (link.id === 'contact-link') {
+      showSection('contact-content');
+    } else if (section && section.trim() !== '') {
+      showSection(section);
+    } else {
+      hideAllSections();
+      closeMenu();
+    }
+    menuList.querySelectorAll('li').forEach(li => li.classList.remove('active'));
+    link.parentElement.classList.add('active');
+  });
+
+  servicesTabsContainer.addEventListener('click', e => {
+    const tab = e.target.closest('.tab');
+    if (!tab) return;
+    const targetId = tab.dataset.target;
+    servicesTabsContainer.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    showTabDirect(targetId);
+  });
+
+  searchButton.addEventListener('click', e => {
+    e.preventDefault();
+    runSearch(searchInput.value);
+  });
+
+  searchInput.addEventListener('keypress', e => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      runSearch(searchInput.value);
+    }
+  });
+
+  searchInput.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      searchInput.value = '';
+      hideAllSections();
+    }
+  });
+
+  // WATCH VIDEOS button
+  document.getElementById('watch-videos-btn').addEventListener('click', e => {
+    e.preventDefault();
+    showSection('watch-videos-content');
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 768) closeMenu();
+  });
+
+  hideAllSections();
+</script>
+
+</body>
+</html>
